@@ -1,0 +1,1 @@
+create a pull request if you have any issues and check out http://hypixeljs-docs.meltedglass.repl.co/index.html for the documentation
